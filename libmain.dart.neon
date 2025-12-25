@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+import 'home.dart';
+
+void main() => runApp(ColiseuApp());
+
+class ColiseuApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Coliseu DH',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        primaryColor: Color(0xFFC41E3A), // Vermelho romano
+        scaffoldBackgroundColor: Color(0xFF0F0F0F),
+      ),
+      home: HomeScreen(),
+    );
+  }
+}
